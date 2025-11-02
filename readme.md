@@ -1,11 +1,11 @@
-# 🚀 Nebula Token Mint — Devnet
+# Nebula Token Mint — Devnet
 
 Welcome to the **Nebula Token Mint Project**!  
 This repository contains the script used to mint a custom SPL token on the Solana **Devnet**.
 
 ---
 
-## 📌 Token Information
+## Token Information
 
 | Field | Value |
 |------|-------|
@@ -15,7 +15,7 @@ This repository contains the script used to mint a custom SPL token on the Solan
 
 ---
 
-## ✅ Mint Details
+## Mint Details
 
 | Field | Value |
 |------|-------|
@@ -23,20 +23,20 @@ This repository contains the script used to mint a custom SPL token on the Solan
 | **Token Account** | `3amX336ZmZdDK3gjAUpBDnjo2NW8XEww7TfhWsQGLAPr` |
 | **Mint Transaction Signature** | `2nPh2A4vuThBLJNccD61JwPgYv8h8FAAzxkxcHmc97Yw7cC5mZc8jXyHjAQ9HnF1q3tjEq3hC3Ha8ykh4KEHga6B` |
 
-You can verify the mint on Solscan using this link 👇  
+You can verify the mint on Solscan using this link  
 https://solscan.io/token/Fa3JUK2dokFJZgjDyXa5dSpRhrBb8veoNnpbw9zvqgzr?cluster=devnet
 
 ---
 
-## 🖥️ Screenshot Evidence
+## Screenshot Evidence
 
-> ✅ Screenshot of terminal output showing successful minting
+> Screenshot of terminal output showing successful minting
 
-📌 **Add your screenshot here**
+**Add your screenshot here**
 ![Mint Success](./screenshots/mint-success.png)
 ---
 
-## ▶️ How to Run This Project
+## How to Run This Project
 
 Clone the repo:
 
